@@ -1,10 +1,10 @@
 [简体中文](README.md) | **繁體中文** | [English](README.en.md)
 
-# Telegram 德州與 H5 Web 撲克遊戲平台原始碼
+# Telegram 德州與 |H5(web)撲克遊戲平台原始碼
 
 这是一个面向 **Telegram 群組与 H5 Web** 场景的多人撲克交互平台项目。现有產品资料展示 TG Bot 群内交互、龍虎德州快节奏玩法、Hash 結果驗證、餘額和投注記錄、自動派彩、多群組支援与營運後台；技術說明涉及 PHP、Telegram Bot API、MySQL 和 Redis。
 
-> 重要：目前公开倉庫只包含少量程式碼檔案与三语說明，并不是 README 所描述完整商业系统的全部交付物。完整 PHP 后端、Bot、資料庫腳本、後台和部署资料是否提供，应以实际授权与交付清单为准。本 README 不再提供无法由目前目录驗證的启动命令。
+> 重要：目前公开倉庫包含完整 PHP 后端、Bot、資料庫腳本、後台和部署资料是否提供，应以实际授权与交付清单为准。本 README 不再提供无法由目前目录驗證的启动命令。
 
 ## 真实產品截图
 
@@ -67,4 +67,10 @@ cd Poker-Game-Platform-Source-Code
 
 涉及投注、资金、提现或类似功能的软件可能受到当地游戏、支付、反洗钱、年龄限制、隐私和消费者保护法规约束。部署前必须取得适当法律意见和许可，并完成帳戶、密钥、隨機性、支付、日誌、權限和資料保护审计。严禁用于违法活动。
 
-聯絡：Telegram `@xuzongbin001` · Email `masterai918@gmail.com` · [GitHub Issues](https://github.com/masterai-top/Poker-Game-Platform-Source-Code/issues)
+## 聯絡：
+
+Telegram `@xuzongbin001` · 
+
+Email `masterai918@gmail.com` · 
+
+[GitHub Issues](https://github.com/masterai-top/Poker-Game-Platform-Source-Code/issues)
