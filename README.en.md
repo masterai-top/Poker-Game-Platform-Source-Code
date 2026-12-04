@@ -1,10 +1,10 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | **English**
 
-# Telegram Poker Bot and H5 Web Game Platform Source Code
+# Telegram Poker Bot | H5(web)Game Platform Source Code
 
 This project presents a multiplayer card-game platform for **Telegram groups and H5 Web**. Existing product material shows Telegram Bot interactions, a fast Dragon-Tiger Texas mode, hash-based result verification, balances and betting records, automated settlement, multi-group operations and an admin dashboard. The documented stack includes PHP, Telegram Bot API, MySQL and Redis.
 
-> Important: the public repository contains only a small code snapshot and three README files, not every component described for the commercial product. Verify the complete PHP backend, Bot, database scripts, admin panel and deployment package against the actual licensed delivery list. This README does not claim that the public snapshot is immediately deployable.
+
 
 ## Real product screenshots
 
@@ -66,4 +66,10 @@ Cloning provides the public snapshot only. Before use, verify the delivery list,
 
 Software involving bets, funds or withdrawals may be regulated by gaming, payment, AML, age, privacy and consumer-protection law. Obtain appropriate legal advice and licenses, and audit accounts, keys, randomness, payments, logs, permissions and data protection before deployment. Illegal use is prohibited.
 
-Contact: Telegram `@xuzongbin001` · Email `masterai918@gmail.com` · [GitHub Issues](https://github.com/masterai-top/Poker-Game-Platform-Source-Code/issues)
+## Contact: 
+
+Telegram `@xuzongbin001` ·
+
+Email `masterai918@gmail.com` · 
+
+[GitHub Issues](https://github.com/masterai-top/Poker-Game-Platform-Source-Code/issues)
